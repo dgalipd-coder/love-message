@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Message</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f0f0f;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .box {
+      max-width: 500px;
+      margin: auto;
+      margin-top: 50px;
+    }
+
+    input {
+      width: 90%;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #ff3b6b;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #message {
+      margin-top: 40px;
+      font-size: 22px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>❤️ Love Message</h1>
+
+    <input id="input" placeholder="Write your message..." />
+    <br>
+    <button onclick="sendMessage()">Send</button>
+
+    <div id="message">No message yet...</div>
+  </div>
+
+  <script>
+    let latestMessage = "";
+
+    function sendMessage() {
+      const input = document.getElementById("input");
+      latestMessage = input.value;
+      document.getElementById("message").innerText = latestMessage;
+      input.value = "";
+    }
+  </script>
+
+</body>
+</html>
